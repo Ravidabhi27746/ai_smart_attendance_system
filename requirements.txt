@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+deepface
+tf-keras
+numpy
+pandas
+pillow
+mysql-connector-python
