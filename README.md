@@ -1,1 +1,1 @@
-# ai_smart_attendance_system
+# ai_smart_attendance
